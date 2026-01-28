@@ -1,0 +1,849 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+html{
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+    scroll-padding-top:6rem;
+    overflow-x: hidden;
+}
+/* --------header--------- */
+header{
+   
+    top: 0;left: 0;right: 0;
+    background-color: #fff;
+    align-items: center;
+    padding: 2rem 9%;
+    justify-content: space-between;
+    z-index: 1000;
+    position: fixed;
+    box-shadow: 5px 4px 5px #c5c3c3;
+     display: flex;
+}
+header .toggler{
+    font-size: 3rem;
+    color: #333;
+    border-radius: .5rem;
+    padding: .5rem 1.5 rem;
+    border: .1rem solid rgba(0,0,0, .1);
+}
+header .fa-bars{
+    display: none;
+    font-size: 3rem;
+    color: #333;
+    border-radius:.5rem ;
+    padding: .5rem 1.5rem;
+    cursor: pointer;
+    border: .1rem solid rgba(0,0,0,.3);
+}
+header #toggler{
+    display:none ;
+ }
+header .logo{
+    font-size: 2rem;
+    color: #333;
+    font-weight: bolder;
+    font-family: Arial;
+    cursor: pointer;
+}
+span{
+    color:palevioletred;
+}
+.span{
+    font-size: 2.6rem;
+}
+/* --------navbar--------- */
+nav{
+    height: 100%;
+    width: 510px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+.nav-list{
+    display: flex;
+    gap: 30px;
+}
+header .nav-list a{
+    text-decoration: none;
+    font-size: 2rem;
+    font-family: Arial;
+    color: rgb(156, 150, 150);
+}
+header .nav-list a:hover{
+    color: pink;
+}
+header .icon{
+    font-size: 3rem;
+    color: #333;
+}
+header .icon i{
+    margin-left: 20px;
+}
+.icon i:hover{
+    color: rgb(227, 79, 104);
+    cursor: pointer;
+}
+/* --------container1--------- */
+.container1{
+    background-color: rgb(234, 215, 219);
+    height: 100vh;
+    width: 100%;
+    font-size: 80%;
+    display: flex;
+}
+.container1 .home{
+    height: 100%;
+    width: 100%;
+    padding-top: 250px;
+    display: flex;
+    background-image: url(img/flowers\ home\ page.png) no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.fresh-flowers{
+    margin-left: 250px;
+    height: 300px;
+    width: 600px;
+     font-family: Arial;
+}
+.fresh-flowers p{
+    font-size: 1.5rem;
+    color: #747272;
+    line-height: 1.7; 
+}
+.fresh-flowers h1{
+    font-size: 6rem; 
+    color: #333; 
+}
+.container1 .home span{
+    font-size: 3.5rem;
+    padding: 1rem 0;
+    line-height: 1.5; 
+}
+button{
+    height: 40px;
+    width: 150px;
+    background:#333;
+    color: white;
+    border-radius: 20px;
+    border: none;
+    font-size: 1.7rem;
+    cursor: pointer;
+}
+.fresh-flowers button{
+    margin-top: 30px;
+}
+button:hover{
+background-color: rgb(227, 79, 104);
+    color:whitesmoke;
+} 
+.container1 .home .home-flower{
+    height: 600px;
+    width: 500px;
+    margin-top: -150px;
+    margin-left: 100px;
+}
+.container1 .home .home-flower img{
+    height: 100%;
+    width: 100%;
+}
+
+/* ---------page2 about --------- */
+
+.page2{
+    height:auto;
+    width: 100%;
+    padding-top: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.page2 .about{
+    margin-left: 100px;
+    margin-right: 100px;
+    height: 400px;
+}
+.about h1{
+    text-align: center;
+    background-color: rgb(245, 238, 239);
+    height: 60px;
+    padding-top: 5px;
+    font-size: 3.5rem;
+    font-weight: 20rem;
+}
+.about1{
+    color: rgb(227, 79, 104);
+}
+.about-section{
+    display: flex;
+}
+.about-left{
+    width: 50%;
+    height: 300px;
+    /* background-color: rgb(49, 49, 32); */
+}
+.about-left video{
+    height: 100%;
+    width:100%;
+    margin-left: 10px;
+}
+.about-left h2{
+    text-align: center;
+    background-color:whitesmoke;
+    margin-top: -150px;
+    mix-blend-mode: difference;
+    font-size: 3rem;
+}
+.about-right{
+    width: 50%;
+    height: 300px;
+    padding-left: 15px;
+}
+.about-right h2{
+    margin-top: 10px;
+    color:  rgb(62, 54, 55);
+    font-size: 3rem;
+}
+.about-right p{
+    color: rgb(156, 150, 150);
+    margin-top: 10px;
+    line-height: 20px;
+    font-size: 1.5rem;
+}
+.about-right button{
+    margin-top: 15px;
+}
+
+/* page2---bottom */
+
+.page2-bottom{
+    margin-top: 10px;
+    height: 150px;
+    width: 100%;
+    background-color:  rgb(155, 148, 148);
+    padding-top: 45px;
+}
+.page2-bottom .bottom{
+    height: 100px;
+    margin-left: 100px;
+    margin-right: 100px;
+    display: flex;
+    gap: 30px;
+    }
+.bottom .order{
+    height: 100%;
+    width: 300px;
+    background-color: rgb(208, 208, 208);
+    display: flex;
+}
+.order .img{
+    height: 100%;
+    width: 100px;
+}
+.img img{
+    height: 100%;
+    width: 100%;
+}
+.order-right{
+    margin-top: 10px;
+}
+.order-right h3,p{
+    margin-top: 10px;
+    font-size: 1.2rem;
+}
+.order-right p{
+    color:rgb(113, 110, 110);
+} 
+
+/* ------------page3 products ---------------*/
+
+.page3{
+   width: 100%;
+   height: auto;
+}
+.products{
+margin-left: 100px;
+margin-right: 100px;
+margin-top: 50px;
+font-family: Arial;
+}
+.products h2{
+    text-align: center;
+    height: 60px;
+    font-size: 4rem;
+    padding-top: 5px;
+    background-color: rgb(245, 238, 239);
+}
+.products .product-row{
+    height: 400px;
+    width:100%;
+    margin-top: 30px;
+    display: flex;
+    gap: 30px;
+}
+.product-row .flower{
+    height: auto;
+    width: auto;
+    box-shadow: 5px 10px 8px #e2dfdf;
+}
+.offer{
+    height: 30px;
+    width: 60px;
+    background-color: #747272;
+    margin: 30px;
+    text-align: center;
+    font-size: 2.2rem;
+    background:rgb(245, 238, 239);
+    color: rgb(227, 79, 104);
+}
+.pot{
+    height: 250px;
+    width: 330px;
+    margin-left: 90px;
+    margin-top: -80px;
+}
+.pot img{
+    width: 100%;
+    height: 100%;
+}
+.pot img:hover{
+    cursor: pointer;
+}
+.products .flower .flower-bottom {
+    width: 100%;
+    height: 120px;
+    background:rgb(245, 238, 239);
+    text-align: center;
+}
+.flower-bottom p{
+    font-size: 3rem;
+    padding-top: 20px;
+    font-weight: 10px;
+}
+.flower-bottom h3{
+    font-size: 1.6rem;
+}
+.flower-bottom span{
+    font-size: 3rem;
+}
+.like{
+    width: 100%;
+    display: flex;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    display: none;
+}
+.like p{
+    font-size: 2rem;
+    color: white;
+     width: 200px;
+} 
+.like .icon{
+    font-size: 3.5rem;
+    color: white;
+     background-color: rgb(196, 76, 96);
+    height: 100%; 
+    width: 100%;
+    text-align: center;  
+}
+.icon p{
+    margin-top: 8px;
+}
+.like .icon:hover{
+    background-color:rgb(155, 104, 113);
+}
+.like .icon i:hover{
+    color: white;
+}
+.flower:hover .like{
+ display: block;
+ display: flex;
+}
+/* --------page4---------- */
+.page4{
+    height: auto;
+    width: 100%;
+}
+.reviews{
+    height: auto;
+    width: auto;
+    margin-top: 30px;
+    box-shadow: 2px 5px 4px #e2dfdf;
+    background-color: #f3eeee;
+}
+.reviews .star{
+    font-size: 2rem;
+    color: rgb(196, 76, 96);
+    padding-top: 20px;
+    margin-left: 30px;
+}
+.review p{
+    font-size: 2rem;
+    margin-left: 20px;
+    margin-right: 20px;
+    color: #747272;
+}
+.Customer-name{
+    display: flex;
+    width: auto;
+    height: 90px;
+    margin-top: 20px;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+.Customer-name .img{
+    height: auto;
+    width: 100px;
+}
+.Customer-name .img img{
+    border-radius: 100px;
+}
+.Customer-name .names{
+    margin-left: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.Customer-name .names h3{
+font-size: 2rem;
+}
+.Customer-name .names p{
+    font-size: 1.7rem;
+    white-space: 20px;
+    margin-left: 1px;
+    margin-top: 5px;
+}
+/* -------page5------- */
+.page5{
+    width: 100%;
+    height: auto;
+}
+ .info{
+    height: 450px;
+    width: 100%;
+    margin-top: 30px;
+    display: flex;
+    } 
+.info .info-left{
+    width: 50%;
+    height: 100%;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-top: 20px;
+}
+
+.info .info-right{
+    width: 50%;
+    height: 100%;
+}
+.info-left input{
+    
+    margin-top: 10px;
+    height: 40px;
+    width: 100%; 
+    padding-left: 10px; 
+}
+.info-left textarea{
+    margin-top: 10px;
+    width: 100%;
+    padding-left: 10px; 
+    padding-top: 10px;
+}
+.info-left .btn{
+    width: 200px;
+    border-radius: 40px;
+    border: none;
+     background-color: #2f2e2e;
+     color: white;
+}
+.info-left .btn:hover{
+     background-color: rgb(196, 76, 96);
+}
+.info .info-right img{
+    height: 100%;
+    width: 100%;
+}
+.bottom1{
+    height:auto;
+    margin-top:50px;
+    display: flex;
+    gap: 140px;
+}
+.head h4{
+    font-size: 2.5rem;
+    color:  #2f2e2e;
+}
+.head li{
+    font-size: 2rem;
+    margin-top: 10px;
+    color: #696666;
+    list-style-type: none;
+}
+
+.tag{
+    text-align: center;
+    font-size: 2rem;
+    margin-top: 50px;
+    height: 30px;
+    background-color:rgb(222, 215, 216);
+}
+
+
+
+
+
+
+
+/* media queries */
+@media (max-width:1295px){
+.about-left{
+    min-height: 320px;
+   }
+   .product-row .flower{
+    width: 336px;
+   }
+   .pot{
+    margin-left: 20px;
+    width:auto;
+   }
+   .review p{
+    font-size: 1.7rem;
+}
+    .reviews{
+        height: auto;
+    }
+    .review p{
+    font-size: 1.4rem;
+   }
+   .head h4{
+    font-size:2rem ;
+   }
+   .bottom1{
+    gap: 100px;
+   }
+}
+@media (max-width:1095px){
+.about-left{
+    height: 320px;  
+   }
+   .page2 .about{
+    margin-left: 20px;
+    margin-right: 20px;
+   }
+}
+@media (max-width:1032px){
+header{
+    padding: 2rem;
+   }
+header{
+    padding: 2rem;
+   }
+   .container1 .home .fresh-flowers{
+    margin-left:150PX;
+   }
+   .container1 .home .home-flower{
+    width: 30%;
+   }
+   .about-section{
+    height: 400px;
+   }
+   /* .about-left h2{
+    margin-top: 10px;
+   } */
+   .page2-bottom{
+    margin-top: 30px;
+   }
+   .page2 .about{
+    margin-left: 20px;
+     margin-right: 20px;
+   }
+    .reviews{
+    width: 250px;
+   }
+}
+@media (max-width:991px) {
+   html{
+    font-size: 55%;
+   } 
+   header{
+    padding: 2rem;
+   }
+   .container1 .home{
+        margin-left: -100px;
+    }
+    .container1 .home .fresh-flowers{
+        width: 400px;
+    }
+    .container1 .home .home-flower{
+        margin-right: 10px;
+    }
+    .container1 .home .home-flower img{
+        width: 400px;
+    }
+    .about-right p{
+    font-size: r1.5em;
+    }
+    .about{
+    height: 600px;
+    }
+    .reviews{
+    width: 210px;
+   }
+}
+@media (max-width:840px) {
+    html .fa-bars{
+        display:block;
+    }
+    header .nav-list{
+        position: absolute;
+        top:100%;left: 0; right: 0;
+        border-top: 0.1rem solid  rgba(0,0,0,.1);
+        flex-direction: column;
+        width: 95%;
+        height: auto;
+        padding: 17px;
+        text-align: left;
+        clip-path: polygon(0 0, 100% 0, 100% 0,0 0);
+    }
+    header #toggler:checked ~ .nav-list {
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);   
+    }
+    header .nav-list a{
+        margin: -2rem;
+        padding: 1rem;
+        background: #fff;
+        border: 1rem solid  rgba(0,0,0,.1);
+        width: 100%;
+    }
+    .container1 .home{
+        margin-left: -70px;
+        font-size: 90%;
+        height: auto;
+    }
+    .container1 .home .fresh-flowers {
+        width: 700px;
+    }
+    .container1 .home h1{
+        font-size:7rem;
+    }
+    .container1 .home .home-flower{
+        display: none;
+    }
+    
+/* ---------page2----------- */
+
+    .about-section{
+        flex-direction: column;
+    }
+    .about-section .about-left{
+        width: 100%;
+    }
+    .page2 .about{
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+    .about-section .about-left{
+        margin-top: 50px;
+    }
+    .about-section .about-right{
+        width: 100%;
+    }
+    .about-right p{
+        font-size: 1.5rem;
+    }
+    .about-right h2{
+        font-size: 4rem;
+    }
+    .page2-bottom{
+        margin-top: 350px;
+    }
+    .page2-bottom .bottom{
+        flex-direction: column;
+    }
+    .page2-bottom .bottom{
+        margin-left: 40px;
+        margin-right: 40px;
+    }
+    .bottom .order{
+        width: 100%;
+        height: 60px;
+    }
+    .order .img{
+        width: 20%;
+        margin-left: 30px;
+    }
+    .order .order-right{
+        text-align:left;
+        width: 30%;
+        margin-left: 100px;
+    }
+    .order-right h3 {
+        font-size: 1.5rem;
+        margin-top: -4px;
+    } 
+    .order-right p{
+        font-size: 1.5rem;
+    }
+    .page2-bottom{
+        height: 360px;
+    }
+    /*------- page3----- */
+    .products{
+        margin-left: 20px;
+        margin-right: 20px;
+
+    }
+    .products .product-row{
+         flex-direction: column;
+    }
+    .products h2{
+        font-size: 3rem;
+        height: 50px;
+    }
+    .products .product-row{
+        height:auto;
+        width: 100%;
+    }
+    .product-row .flower{
+        width: auto;
+        align-items: center;
+        margin-top: 30px;
+        margin-left: 150px;
+        margin-right: 150px;
+    }
+    .flower .pot{
+        justify-content: center;
+        align-items: center;
+    }
+    /* -------page4---- */
+
+    .review .reviews{
+    margin-left: 150px;
+    width: auto;
+    margin-right: 150px;
+}
+.Customer-name .img{
+    padding-top: 10px;
+    height: 50px;
+    width: 50px;
+}
+/* -------page5-------  */
+.info{
+    flex-direction: column-reverse;
+    height: auto;
+}
+.info .info-left{
+  margin-left: 150px;
+  margin-right: 150px;
+}
+.info-left input{
+    width: 120%;  
+}
+.info-left textarea{
+    width: 120%;
+}
+.info .info-right{
+     margin-left: 150px;
+  margin-right: 150px;
+}
+.bottom1{
+    flex-direction: column;
+    margin-left: 150px;
+  margin-right: 150px;
+  margin-top: 100px;
+}
+.head{
+margin-top: -60px;
+}
+}
+ @media (max-width:799){
+    .about-right{
+    font-size: 1.3rem;
+    }
+     .page2-bottom{
+        margin-top: 280px;
+    }
+    
+} 
+@media (max-width:565px){
+    .about-right p{
+        font-size: 1.4rem;
+        line-height: 15px;
+    }
+     .page2-bottom{
+        margin-top: 340px;
+    }
+    .product-row .flower{
+        margin-left: 40px;
+        margin-right: 40px;
+    }
+    .product-row .reviews{
+        margin-left: 40px;
+        margin-right: 40px;
+    }
+    .info .info-left{
+    margin-left: 40px;
+    margin-right: 40px;
+    width: 80%;
+}
+    .info-left input{
+    width:100%;  
+}
+    .info-left textarea{
+    width: 100%;
+}
+.bottom1{
+     margin-left: 40px;
+    margin-right: 40px;
+}
+.info-right img{
+        margin-left: -100px;
+    }
+}
+
+@media (max-width:450px) {
+   html{
+        font-size: 40%;
+   } 
+    header .nav-list{
+        width: 92%;
+    }
+    header .icon i{
+        margin-left: 5px;   
+    }
+    .container1 .home {
+        margin-left: 10PX;
+    }
+    .container1 .home .fresh-flowers{
+        margin-left: 10PX;
+    }
+    /* ---------page2----------- */
+
+    .about-right h2{
+        font-size: 3rem;
+    }
+    .page2-bottom{
+        margin-top: 350px;
+    }
+    .about-right p{
+        font-size: 2rem;
+    }
+    .order .order-right{
+        margin-left: 20px;
+    }
+     .info2 .info-left{
+    margin-left: 40px;
+    margin-right: 40px;
+    width: 60%;
+    } 
+    .info2{
+        margin-top: 20px;
+    }
+    .info-left .btn{
+        width: 150px;
+    }
+    .info-right img{
+        margin-left: -100px;
+    }
+}
